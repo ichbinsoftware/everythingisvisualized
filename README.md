@@ -86,7 +86,7 @@ You may copy, modify, distribute, remix, and commercialize this work without per
 
 - [ichbinsoftware/everythingisfree](https://github.com/ichbinsoftware/everythingisfree) — Album stems, artwork, npm package
 
-- [ichbinsoftware/everythingisremixed](https://github.com/ichbinsoftware/everythingisremixed) — Online remixer, efffects bus and online sharing
+- [ichbinsoftware/everythingisremixed](https://github.com/ichbinsoftware/everythingisremixed) — Online remixer, effects bus and online sharing
 
 ---
 
